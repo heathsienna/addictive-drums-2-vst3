@@ -1,0 +1,13 @@
+{
+  "package": "Addictive Drums 2",
+  "version": "v2.7.1",
+  "buildId": "91a75a16",
+  "architecture": "x86_64",
+  "os": "Windows 10 / Windows 11",
+  "environment": {
+    "portableMode": true,
+    "hardwareAcceleration": "auto",
+    "checkUpdatesOnLaunch": false,
+    "logLevel": "info"
+  }
+}
